@@ -1,2 +1,2 @@
 # voice-to-text-in-Persian
-turn the voice to persian language using vodka
+turn the voice to persian language using vosk
